@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knut – Finanzen im Blick</title>
+  <meta name="description" content="Knut liest Kontoauszüge ein, ordnet Buchungen automatisch zu und zeigt, wohin das Geld geht. Für Android und Windows, ohne Cloud.">
+  <meta name="theme-color" content="#16313A">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=202612051255">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Knut, zum Seitenanfang">
+      <img src="img/icon.svg" alt="" width="32" height="32">
+      <span>Knut</span>
+    </a>
+    <nav aria-label="Seitenbereiche">
+      <a href="#download">Download</a>
+      <a href="#video">Video</a>
+      <a href="#funktionen">Funktionen</a>
+      <a href="#anleitung">Anleitung</a>
+      <a href="#versionen">Versionen</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">„Auf jeden Knut achten.“</p>
+          <h1>Deine Finanzen im Blick. Ohne Cloud.</h1>
+          <p class="lead">Knut liest Kontoauszüge ein, ordnet jede Buchung automatisch zu und zeigt, wohin dein Geld geht. Für Android und Windows. Alle Daten bleiben verschlüsselt auf deinen Geräten.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" data-asset="apk" href="https://github.com/wilko0/knut-downloads/releases/latest">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.4 11.4 0 00-9.84 0L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+              <span>Für Android laden</span>
+            </a>
+            <a class="btn btn-secondary" data-asset="setup" href="https://github.com/wilko0/knut-downloads/releases/latest">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.4-1v7.1H3zm0 13l7.4 1v-7H3zm8.2 1.1L21 21v-8.4h-9.8zm0-15.2v7.2H21V3z"/></svg>
+              <span>Für Windows laden</span>
+            </a>
+          </div>
+          <p class="hero-meta" id="hero-meta">Aktuelle Version wird geladen …</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone"><img src="img/geldfluss.png" alt="" width="412" height="900"></div>
+          <img class="hero-coin" src="img/icon.svg" alt="" width="140" height="140">
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="section-lead">Die Dateien kommen direkt von GitHub. Knut meldet sich danach selbst, wenn es eine neue Version gibt.</p>
+
+        <div class="release-card" id="release-card">
+          <div class="release-head">
+            <div>
+              <p class="label">Aktuelle Version</p>
+              <p class="version" id="rel-version">…</p>
+              <p class="muted" id="rel-date"></p>
+            </div>
+            <a class="link" href="https://github.com/wilko0/knut-downloads/releases">Alle Versionen auf GitHub ↗</a>
+          </div>
+
+          <div class="dl-grid">
+            <a class="dl dl-main" data-asset="apk" href="https://github.com/wilko0/knut-downloads/releases/latest">
+              <span class="dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.4 11.4 0 00-9.84 0L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg></span>
+              <span class="dl-text"><strong>Android (APK)</strong><span class="muted" data-info="apk">ab Android 10</span></span>
+              <span class="dl-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="dl" data-asset="setup" href="https://github.com/wilko0/knut-downloads/releases/latest">
+              <span class="dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.4-1v7.1H3zm0 13l7.4 1v-7H3zm8.2 1.1L21 21v-8.4h-9.8zm0-15.2v7.2H21V3z"/></svg></span>
+              <span class="dl-text"><strong>Windows-Installation</strong><span class="muted" data-info="setup">Windows 10 und 11, 64 Bit</span></span>
+              <span class="dl-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="dl" data-asset="zip" href="https://github.com/wilko0/knut-downloads/releases/latest">
+              <span class="dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-8l-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V8a2 2 0 00-2-2zm-4 4h-2v2h2v2h-2v2h-2v-2h2v-2h-2v-2h2V8h2z"/></svg></span>
+              <span class="dl-text"><strong>Windows ohne Installation</strong><span class="muted" data-info="zip">ZIP zum Entpacken</span></span>
+              <span class="dl-arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="qr-row">
+            <img src="img/qr.svg" alt="QR-Code zu dieser Seite" width="112" height="112" class="qr">
+            <p>Am PC unterwegs? Scanne den Code mit dem Handy, um diese Seite dort zu öffnen und die APK direkt aufs Handy zu laden.</p>
+          </div>
+        </div>
+
+        <div class="install-grid">
+          <article class="card">
+            <h3>Auf Android installieren</h3>
+            <ol>
+              <li>Oben „Android (APK)“ antippen und die Datei herunterladen.</li>
+              <li>Die Datei in den Downloads antippen.</li>
+              <li>Beim ersten Mal fragt Android, ob Browser oder „Dateien“ Apps installieren dürfen: erlauben.</li>
+              <li>„Installieren“ tippen. Für ein Update die neue APK einfach drüber installieren, deine Daten bleiben erhalten.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>Auf Windows installieren</h3>
+            <ol>
+              <li>„Windows-Installation“ herunterladen und starten. Es braucht keine Administratorrechte.</li>
+              <li>Zeigt Windows „Der Computer wurde durch Windows geschützt“: auf <em>Weitere Informationen</em> und dann <em>Trotzdem ausführen</em> klicken. Das liegt daran, dass Knut nicht kostenpflichtig signiert ist.</li>
+              <li>Auf Wunsch legt die Installation eine Desktop-Verknüpfung an.</li>
+              <li>Für ein Update das neue Setup drüber installieren, die Daten bleiben erhalten.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="section section-alt">
+      <div class="wrap">
+        <h2>Knut in 90 Sekunden</h2>
+        <p class="section-lead">Ein kurzer Rundgang durch die App mit Beispieldaten. Mit Ton.</p>
+        <div class="video-frame">
+          <video controls preload="none" playsinline poster="video/knut-rundgang.jpg" width="1280" height="720">
+            <source src="video/knut-rundgang.mp4" type="video/mp4">
+            Dein Browser kann das Video nicht abspielen. <a href="video/knut-rundgang.mp4">Video herunterladen</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="funktionen" class="section">
+      <div class="wrap">
+        <h2>Was Knut kann</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg></div>
+            <h3>Einlesen</h3>
+            <p>DKB als CSV oder PDF, Trade Republic eingebaut, jede andere Bank über einen Assistenten. Doppelte Buchungen erkennt Knut selbst.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 11.6l-9-9A2 2 0 0011 2H4a2 2 0 00-2 2v7c0 .55.22 1.05.59 1.42l9 9a2 2 0 002.82 0l7-7a2 2 0 00-.01-2.82zM5.5 7a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/></svg></div>
+            <h3>Zuordnen</h3>
+            <p>Regeln, Gelerntes und eingebautes Wissen über rund 3.160 Händler. Unsichere Fälle landen unter „Prüfen“, und Knut lernt aus jeder Antwort.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></svg></div>
+            <h3>Auswerten</h3>
+            <p>Einnahmen, Ausgaben, Sparquote, Geldfluss als Diagramm, Monatsverlauf, Fixkosten und Abos, Vermögen bei Banken und Brokern.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V1L8 5l4 4V6a6 6 0 015.7 7.9l1.5 1.5A8 8 0 0012 4zm0 14a6 6 0 01-5.7-7.9L4.8 8.6A8 8 0 0012 20v3l4-4-4-4z"/></svg></div>
+            <h3>PC und Handy</h3>
+            <p>Einmal per QR-Code koppeln, danach gleichen sich beide verschlüsselt im heimischen WLAN ab. Jedes Gerät funktioniert auch allein.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6A5 5 0 007 6v2H6a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V10a2 2 0 00-2-2zm-6 9a2 2 0 110-4 2 2 0 010 4zm3.1-9H8.9V6a3.1 3.1 0 016.2 0z"/></svg></div>
+            <h3>Sicher</h3>
+            <p>Verschlüsselte Datenbank, App-Sperre mit Fingerabdruck oder Windows Hello und Datensicherung als Datei.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-6h2zm0-8h-2V7h2z"/></svg></div>
+            <h3>Einfach</h3>
+            <p>Deutsche Oberfläche, Kurzanleitung mit Bildern, helles und dunkles Design und ein Hinweis, wenn es eine neue Version gibt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="anleitung" class="section section-alt">
+      <div class="wrap">
+        <h2>Kurzanleitung</h2>
+        <p class="section-lead">In neun Schritten von der Bank-Datei zur Übersicht. Die Bilder zeigen Beispieldaten. Tippe auf ein Bild, um es zu vergrößern. Dieselbe Anleitung findest du in der App unter „Einstellungen“ → „Über Knut“ → „Kurzanleitung“.</p>
+        <ol class="guide">
+          <li class="guide-step no-image" id="schritt-1">
+            <div>
+              <div class="guide-title"><span class="guide-num">1</span><h3>Kontoauszug bei der Bank herunterladen</h3></div>
+              <p>Melde dich im Online-Banking deiner Bank an (am besten am PC). Suche bei den Umsätzen nach „Export“, „Herunterladen“ oder „CSV“. Wähle einen Zeitraum, zum Beispiel das ganze letzte Jahr, und speichere die Datei. Das Format heißt meist „CSV“ oder „Excel (CSV)“. Bei der DKB geht am Handy auch die PDF „Umsatzliste“.</p>
+            </div>
+          </li>
+          <li class="guide-step" id="schritt-2">
+            <div>
+              <div class="guide-title"><span class="guide-num">2</span><h3>Datei in Knut einlesen</h3></div>
+              <p>Öffne in Knut die Seite „Import“ und tippe auf „Datei wählen (CSV oder PDF)“. Wähle die heruntergeladene Datei aus. Knut erkennt die Bank und liest alle Buchungen ein. Doppelte Buchungen werden automatisch übersprungen. Du kannst also ruhig überlappende Zeiträume einlesen.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 2 vergrößern"><img src="img/guide/import.png" alt="Knut: Datei in Knut einlesen" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-3">
+            <div>
+              <div class="guide-title"><span class="guide-num">3</span><h3>Bei einer neuen Bank: einmal Spalten prüfen</h3></div>
+              <p>Kennt Knut deine Bank noch nicht, öffnet sich ein Assistent. Er zeigt jede Spalte der Datei und schlägt vor, was darin steht, zum Beispiel Datum, Betrag oder Empfänger. Gelb markierte Spalten bitte kurz prüfen. Unten siehst du eine Vorschau. Beim nächsten Mal erkennt Knut die Bank von selbst.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 3 vergrößern"><img src="img/guide/assistent.png" alt="Knut: Bei einer neuen Bank: einmal Spalten prüfen" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-4">
+            <div>
+              <div class="guide-title"><span class="guide-num">4</span><h3>Die Übersicht lesen</h3></div>
+              <p>Oben stehen die wichtigsten Zahlen für den gewählten Zeitraum: Einnahmen, Ausgaben, Netto (was übrig blieb) und was du gespart hast. Das kleine (i) erklärt jede Zahl. Darunter siehst du, wofür das Geld ausgegeben wurde und woher es kam. Tippe auf einen Balken, dann siehst du die Details.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 4 vergrößern"><img src="img/guide/uebersicht.png" alt="Knut: Die Übersicht lesen" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-5">
+            <div>
+              <div class="guide-title"><span class="guide-num">5</span><h3>Unklare Buchungen zuordnen („Prüfen“)</h3></div>
+              <p>Bei manchen Buchungen weiß Knut nicht sicher, wohin sie gehören. Sie landen unter „Prüfen“, gruppiert nach Händler. Wähle einmal die passende Kategorie. Dann übernimmt Knut sie für alle Buchungen dieses Händlers und lernt dazu. Mit der Zeit wird diese Liste immer kürzer.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 5 vergrößern"><img src="img/guide/pruefen.png" alt="Knut: Unklare Buchungen zuordnen („Prüfen“)" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-6">
+            <div>
+              <div class="guide-title"><span class="guide-num">6</span><h3>Buchungen suchen und ändern</h3></div>
+              <p>Unter „Buchungen“ findest du alles, was eingelesen wurde. Oben kannst du nach Zeitraum, Konto und Kategorie filtern oder nach einem Händler oder Betrag suchen. Tippe eine Buchung an, um die Kategorie zu ändern oder eine Notiz zu schreiben.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 6 vergrößern"><img src="img/guide/buchungen.png" alt="Knut: Buchungen suchen und ändern" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-7">
+            <div>
+              <div class="guide-title"><span class="guide-num">7</span><h3>Fixkosten und Abos im Blick</h3></div>
+              <p>Die Seite „Fixkosten“ findet regelmäßige Zahlungen von selbst: Miete, Versicherungen, Abos, Sparraten. Du siehst, was jeden Monat fest abgeht. Zahlungen, die nicht mehr laufen, kannst du ausblenden.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 7 vergrößern"><img src="img/guide/fixkosten.png" alt="Knut: Fixkosten und Abos im Blick" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-8">
+            <div>
+              <div class="guide-title"><span class="guide-num">8</span><h3>PC und Handy verbinden (wer möchte)</h3></div>
+              <p>Knut funktioniert auch auf nur einem Gerät. Wenn du PC und Handy verbinden möchtest: Am PC unter „Sync“ auf „Code anzeigen“ klicken, am Handy unter „Sync“ auf „Code scannen“ tippen. Danach gleichen sich beide im WLAN von selbst ab, solange Knut auf beiden offen ist.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 8 vergrößern"><img src="img/guide/sync.png" alt="Knut: PC und Handy verbinden (wer möchte)" width="412" height="900" loading="lazy"></button>
+          </li>
+          <li class="guide-step" id="schritt-9">
+            <div>
+              <div class="guide-title"><span class="guide-num">9</span><h3>Sicher aufbewahren</h3></div>
+              <p>Unter „Einstellungen“ kannst du eine App-Sperre einschalten (Fingerabdruck, Gesicht oder PIN des Geräts). Lege dort ab und zu eine Datensicherung an und speichere die Datei an einem sicheren Ort. Merke dir das Passwort der Sicherung gut. Ohne Passwort lässt sie sich nicht öffnen.</p>
+            </div>
+            <button type="button" class="guide-shot" aria-label="Bild zu Schritt 9 vergrößern"><img src="img/guide/einstellungen.png" alt="Knut: Sicher aufbewahren" width="412" height="900" loading="lazy"></button>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="versionen" class="section">
+      <div class="wrap">
+        <h2>Versionshinweise</h2>
+        <p class="section-lead">Was sich in welcher Version geändert hat. Neueste Version zuerst.</p>
+        <div class="changelog">
+          <article class="cl-version" data-version="0.9.5">
+            <h3>0.9.5 <span class="cl-date">01.12.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>„Fehler melden / Wunsch äußern“ führt jetzt zur öffentlichen Download-Seite (<code>wilko0/knut-downloads</code>), damit alle Nutzer melden können. Die Art steht im Titel („[Fehler]“ oder „[Wunsch]“).</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.9.4">
+            <h3>0.9.4 <span class="cl-date">30.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li><strong>Eigene Buchungen</strong>: Knopf „+ Buchung“ unter „Buchungen“ für Barzahlungen oder Buchungen von einem früheren Konto, auch vor 2024. Mit Stift-Symbol markiert, bearbeitbar und löschbar.</li>
+              <li><strong>Startwert für Depots</strong>: Einzahlungen vor Beginn der eigenen Daten (z. B. von einem früheren Konto) zählen als eingezahlt, damit der Gewinn stimmt.</li>
+              <li><strong>Kategorien von einer KI prüfen lassen</strong> (Einstellungen): alle Buchungen als JSON speichern, z. B. Claude geben und die Korrekturen wieder einlesen. Knut zeigt vorher, was sich ändert, und lernt aus den übernommenen Korrekturen.</li>
+              <li><strong>Fehler melden / Wunsch äußern</strong> (Einstellungen → Über Knut): öffnet ein vorausgefülltes GitHub-Issue im Browser.</li>
+              <li>Lernmodell: Bei Kartenzahlungen zählen Textbausteine wie „VISA Debitkartenumsatz vom …“ und der Ort nicht mehr. Unbekannte Händler wurden sonst der häufigsten Karten-Kategorie zugeordnet (z. B. „Tanken“). Ohne bekanntes Wort gibt es nur noch einen Vorschlag unter „Prüfen“.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.9.3">
+            <h3>0.9.3 <span class="cl-date">30.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Neues Diagramm <strong>Geldfluss</strong> in der Übersicht (Sankey): links die Einnahmen, in der Mitte das verfügbare Geld, rechts die Ausgabenbereiche, das Gesparte und was übrig blieb. Antippen öffnet die Details.</li>
+              <li>Fehlt Geld (mehr ausgegeben als eingenommen), zeigt der Geldfluss links „Vom Kontostand“ oder „Aus Erspartem“.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.9.2">
+            <h3>0.9.2 <span class="cl-date">30.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>PDF-Import versteht auch den DKB-„Auszug“, den die Banking-App am Handy erzeugt (anderes Datums- und Betragsformat, Anschrift im Kopf).</li>
+              <li>Buchstabenpaare wie „fl“ oder „ft“, die in diesen PDFs fehlen („Kau and“), werden ergänzt („Kaufland“).</li>
+              <li>Der Abgleich mit vorhandenen Buchungen erkennt Doppelte auch dann, wenn der Verwendungszweck in PDF und CSV verschieden ist.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.9.1">
+            <h3>0.9.1 <span class="cl-date">29.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Diagramme: Die Monatsachse beschriftet nur so viele Monate, wie nebeneinander passen, auf runden Monaten (Jan/Apr/Jul/Okt) oder nur mit Jahreszahlen. Die größere Schrift am Handy wird berücksichtigt.</li>
+              <li>Die Legende „Einnahmen / Ausgaben“ steht unter der Überschrift.</li>
+            </ul>
+          </article>
+          <details class="cl-older">
+            <summary>Ältere Versionen (11)</summary>
+            <div class="changelog">
+          <article class="cl-version" data-version="0.9.0">
+            <h3>0.9.0 <span class="cl-date">29.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>DKB-Umsatzliste als <strong>PDF</strong> importieren (Export aus der Banking-App am Handy).</li>
+              <li>Zusätzlicher grober Abgleich: Derselbe Zeitraum als PDF und als CSV ergibt keine doppelten Buchungen.</li>
+              <li>Warnung, wenn in der PDF Seiten fehlen.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.8.4">
+            <h3>0.8.4 <span class="cl-date">29.11.2026, nicht einzeln freigegeben</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Hinweis auf <strong>fehlende Zeiträume</strong>: beim Import und als Kasten in der Übersicht, außerdem wenn die neuesten Daten älter als 40 Tage sind. Hinweise lassen sich ausblenden.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.8.3">
+            <h3>0.8.3 <span class="cl-date">29.11.2026, nicht einzeln freigegeben</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Neues Logo (Kupfermünze mit Chart) statt des „K“ in Seitenleiste, Willkommen und Sperrbildschirm.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.8.2">
+            <h3>0.8.2 <span class="cl-date">29.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Neues <strong>App-Icon</strong> für Windows und Android.</li>
+              <li>Händler-Wissen auf rund 3.160 Stichworte erweitert. Offene Buchungen werden nach dem Update einmal neu bewertet.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.8.1">
+            <h3>0.8.1 <span class="cl-date">24.11.2026, nicht einzeln freigegeben</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Vermögen: Antippen eines Eintrags zeigt alle Buchungen dahinter.</li>
+              <li>Einträge zusammenfassen („Zu anderem Eintrag zählen“) und wieder trennen.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.8.0">
+            <h3>0.8.0 <span class="cl-date">24.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Eingebautes <strong>Händler-Wissen</strong> (rund 680 bekannte Händler und Stichworte), damit weniger Buchungen von Hand zugeordnet werden müssen.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.7.0">
+            <h3>0.7.0 <span class="cl-date">24.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Kachel <strong>Vermögen</strong>: Stand je Bank oder Broker eintragen, Gewinn und Verlust gegenüber dem Eingezahlten.</li>
+              <li>Konten lassen sich in den Einstellungen entfernen (z. B. Trade Republic, wenn nur noch der Stand eingetragen wird).</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.6.1">
+            <h3>0.6.1 <span class="cl-date">24.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Wertpapierkäufe im Depot zählen nicht mehr doppelt als Sparen.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.6.0">
+            <h3>0.6.0 <span class="cl-date">24.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Lernmodell: Knut lernt aus jeder Zuordnung und schlägt Kategorien vor.</li>
+              <li>Hinweis auf neue Versionen (über die öffentliche Download-Seite).</li>
+              <li>Kurzanleitung mit Bildern.</li>
+              <li>Sparziele nach Bank benannt und zusammengefasst (z. B. „Trade Republic“ statt „Eigen Tagesgeld“).</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.5.0">
+            <h3>0.5.0 <span class="cl-date">24.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Abgleich zwischen PC und Handy im WLAN: Kopplung per QR-Code, verschlüsselte Übertragung, automatischer Abgleich.</li>
+            </ul>
+          </article>
+          <article class="cl-version" data-version="0.4.x">
+            <h3>0.4.x <span class="cl-date">23.11.2026</span> <span class="cl-badge" hidden>aktuell</span></h3>
+            <ul>
+              <li>Übersicht mit Kennzahlen, Bereichen, Händlern und Monatsverlauf; Buchungsfilter; Prüfen; Regeln; Fixkosten.</li>
+              <li>Import-Assistent für beliebige Banken, Trade Republic eingebaut.</li>
+              <li>Konto-Auswahl, Details zu Einnahmen und „Gespart / angelegt“, Erklärungen zu Netto und Sparquote.</li>
+              <li>App-Sperre, Datensicherung, Willkommens-Assistent.</li>
+              <li>Grundgerüst mit automatischen Builds für Windows und Android.</li>
+              <li>Verschlüsselte Datenbank, DKB-Import, Kategorisierung.</li>
+              <li>Übernahme der Daten aus dem bisherigen Python-Finanz-Tool.</li>
+            </ul>
+          </article>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="datenschutz" class="section section-dark">
+      <div class="wrap narrow">
+        <h2>Deine Daten bleiben bei dir</h2>
+        <p>Knut hat kein Konto, keine Cloud und keine Werbung. Die Datenbank ist verschlüsselt und liegt nur auf deinen Geräten. Die App fragt einmal am Tag bei GitHub nach, ob es eine neue Version gibt, sonst nichts.</p>
+        <p>Diese Seite zählt Aufrufe anonym mit GoatCounter: ohne Cookies, ohne personenbezogene Daten und ohne Werbung. Sonst fragt sie nur GitHub nach der neuesten Version.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="brand small"><img src="img/icon.svg" alt="" width="24" height="24"> Knut</span>
+      <a class="muted quiet-link" href="statistik/">Stand der Seite: 05.12.2026</a>
+      <a class="link" href="https://github.com/wilko0/knut-downloads/releases">Alle Downloads auf GitHub</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" aria-label="Schließen">×</button>
+    <img alt="">
+  </div>
+
+  <script src="app.js?v=202612051255"></script>
+  <script data-goatcounter="https://knut.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Knut Statistik</title>
+  <meta name="theme-color" content="#16313A">
+  <link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="statistik.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../" aria-label="Zur Startseite">
+      <img src="../img/icon.svg" alt="" width="32" height="32">
+      <span>Knut</span>
+    </a>
+    <nav aria-label="Seitenbereiche">
+      <a href="#downloads">Downloads</a>
+      <a href="#besuche">Besuche</a>
+      <a href="#versionen">Versionen</a>
+    </nav>
+  </header>
+
+  <main class="wrap stats">
+    <div class="stats-head">
+      <div>
+        <h1>Statistik</h1>
+        <p class="muted" id="updated">Zahlen werden geladen …</p>
+      </div>
+      <div class="range" role="group" aria-label="Zeitraum">
+        <button type="button" data-range="7">7 Tage</button>
+        <button type="button" data-range="30" aria-pressed="true">30 Tage</button>
+        <button type="button" data-range="90">90 Tage</button>
+        <button type="button" data-range="365">1 Jahr</button>
+        <button type="button" data-range="all">Gesamt</button>
+        <span class="range-custom">
+          <label>von <input type="date" id="from"></label>
+          <label>bis <input type="date" id="to"></label>
+        </span>
+      </div>
+    </div>
+
+    <p class="notice" id="notice" hidden></p>
+
+    <section class="kpis" aria-label="Kennzahlen">
+      <article class="kpi"><p class="kpi-label">Downloads</p><p class="kpi-value" id="k-dl">–</p><p class="kpi-sub" id="k-dl-sub"></p></article>
+      <article class="kpi"><p class="kpi-label">Besucher der Website</p><p class="kpi-value" id="k-vis">–</p><p class="kpi-sub" id="k-vis-sub"></p></article>
+      <article class="kpi"><p class="kpi-label">Download-Klicks auf der Website</p><p class="kpi-value" id="k-clicks">–</p><p class="kpi-sub" id="k-clicks-sub"></p></article>
+      <article class="kpi"><p class="kpi-label">Video gestartet</p><p class="kpi-value" id="k-video">–</p><p class="kpi-sub" id="k-video-sub"></p></article>
+    </section>
+
+    <section id="downloads" class="panel">
+      <h2>Downloads pro Tag</h2>
+      <p class="muted small">Aus den Zählern von GitHub. Enthält auch Updates, die über den Hinweis in der App geladen werden.</p>
+      <div class="chart" id="chart-dl"></div>
+      <div class="split" id="dl-platform"></div>
+    </section>
+
+    <section id="besuche" class="panel">
+      <h2>Besucher pro Tag</h2>
+      <p class="muted small">Gezählt mit GoatCounter, ohne Cookies und ohne personenbezogene Daten.</p>
+      <div class="chart" id="chart-vis"></div>
+      <div class="lists">
+        <article><h3>Herkunft</h3><div class="toplist" id="l-refs"></div></article>
+        <article><h3>Länder</h3><div class="toplist" id="l-locations"></div></article>
+        <article><h3>Gerät</h3><div class="toplist" id="l-sizes"></div></article>
+        <article><h3>System</h3><div class="toplist" id="l-systems"></div></article>
+        <article><h3>Browser</h3><div class="toplist" id="l-browsers"></div></article>
+        <article><h3>Seiten und Ereignisse</h3><div class="toplist" id="l-pages"></div></article>
+      </div>
+    </section>
+
+    <section id="versionen" class="panel">
+      <h2>Downloads je Version</h2>
+      <p class="muted small" id="ver-note"></p>
+      <div class="table-wrap">
+        <table class="table" id="t-versions">
+          <thead><tr><th scope="col">Version</th><th scope="col">Android</th><th scope="col">Windows-Setup</th><th scope="col">Windows-ZIP</th><th scope="col">Summe</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <script src="statistik.js"></script>
+</body>
+</html>
